@@ -1,0 +1,194 @@
+Visão análitica sobre as perguntas do desafio e separação de conteúdos que podem se encaixar um ao outro
+
+Estratégia de Análise de Vinhos com Diversos Gráficos
+1. Análise de Preços e Pontuações dos Vinhos
+
+Comece com uma análise geral dos preços e pontuações, explorando como esses fatores se distribuem e se relacionam entre si. Use gráficos de caixa, violino, barras e linha para observar essas variáveis de diferentes perspectivas.
+
+Gráficos de Caixa e Violino:
+
+Esses gráficos podem ser usados para analisar a distribuição e a variabilidade do preço e da pontuação entre diferentes grupos.
+
+Perguntas:
+
+Como o preço dos vinhos varia entre os diferentes países?
+
+Como a pontuação média dos vinhos varia por região?
+
+Como a distribuição dos preços dos vinhos muda ao longo dos anos?
+
+Qual é a distribuição dos preços dos vinhos?
+
+Existe uma diferença significativa entre os preços dos vinhos orgânicos e não orgânicos?
+
+Gráficos recomendados:
+
+Boxplot: Para comparar a variação de preço e pontuação por país, região, e orgânico/não orgânico.
+
+Violino: Para mostrar a distribuição completa de preço e pontuação, permitindo uma comparação entre diferentes países, regiões ou tipos de vinho.
+
+Como usar:
+
+Com o gráfico de boxplot de Preço por País, você pode ver os outliers (vinhos extremamente caros ou baratos) e a mediana de preço entre os países.
+
+Usar um gráfico de violino de Preço por Ano ajuda a visualizar se os preços estão se tornando mais concentrados ou mais dispersos ao longo dos anos, permitindo entender tendências no mercado de vinhos.
+
+Gráficos de Barras:
+
+Use barras para comparações diretas de médias entre grupos (países, regiões, variedades).
+
+Perguntas:
+
+Qual é a média de pontos dos vinhos por país?
+
+Como a pontuação média dos vinhos varia por região?
+
+Quais são os 5 países com os vinhos mais bem avaliados?
+
+Gráficos recomendados:
+
+Barras: Para comparar a média de pontuação por país, região, ou variedade de vinho.
+
+Como usar:
+
+Um gráfico de barras de Média de Pontuação por País ajuda a identificar rapidamente quais países produzem vinhos com melhores avaliações.
+
+Uma barras agrupadas de Pontuação por Região e Variedade permite observar não apenas as médias de pontuação, mas também como diferentes variedades de vinhos se saem em diferentes regiões.
+
+
+2. Tendências ao Longo do Tempo: Preço, Pontuação e Outros Fatores
+
+Agora, você pode investigar como as variáveis evoluem ao longo do tempo (anos, safras) usando gráficos de linha e barras.
+
+Gráficos de Linha:
+
+Esses gráficos são perfeitos para observar mudanças ao longo do tempo, como tendências de preço ou pontuação média.
+
+Perguntas:
+
+Existe alguma tendência nos pontos dos vinhos ao longo dos anos?
+
+Existe uma tendência de aumento ou diminuição nos preços dos vinhos ao longo dos anos?
+
+Como a pontuação dos vinhos muda ao longo do tempo?
+
+Como a distribuição dos preços dos vinhos muda ao longo dos anos?
+
+Gráficos recomendados:
+
+Gráfico de linha: Para observar como o preço e a pontuação dos vinhos mudam ao longo dos anos.
+
+Como usar:
+
+Um gráfico de linha de Pontuação dos Vinhos ao Longo dos Anos pode mostrar se a qualidade dos vinhos está aumentando ou diminuindo com o tempo.
+
+Um gráfico de linha de Preço Médio por Ano ajudaria a observar se os preços estão subindo ao longo do tempo, possivelmente devido a tendências do mercado ou inflação.
+
+
+3. Comparações Diretas: Melhor Custo-Benefício, Outliers e Diferenças por Tipo de Vinho
+
+Agora, podemos comparar diferentes aspectos dos vinhos, como o custo-benefício (pontuação/preço), analisar os outliers e comparar as diferenças entre os tipos de vinho (tinto vs. branco, orgânico vs. não orgânico).
+
+Gráficos de Caixa, Violino e Barras:
+
+Gráficos de caixa e violino podem ser usados para visualizar a dispersão de variáveis e comparar características, como preço/pontuação.
+
+Gráficos de barras podem ser usados para comparar médias ou totais, como o custo-benefício.
+
+Perguntas:
+
+Quais vinhos são considerados os melhores em termos de custo-benefício (preço/pontuação)?
+
+Existem outliers significativos nos preços dos vinhos?
+
+Existe uma diferença nas pontuações dos vinhos tintos versus brancos?
+
+Qual é a média de preços dos vinhos por variedade?
+
+Gráficos recomendados:
+
+Boxplot ou violino para analisar a dispersão de preço/pontuação.
+
+Barras para comparar as médias de preço entre diferentes variedades de vinhos ou entre tintos e brancos.
+
+Como usar:
+
+Um gráfico de violino de Preço x Pontuação ajudará a identificar vinhos que se destacam em termos de custo-benefício (vinhos com altas pontuações por preços mais baixos).
+
+O boxplot de Preço x Tipo de Vinho (Tinto vs. Branco) permitirá ver se há diferenças significativas no preço médio entre os vinhos tintos e brancos.
+
+
+4. Análise de Diversidade de Notas e Descrições
+
+Agora, use gráficos para examinar como as descrições dos vinhos e a diversidade de notas se relacionam com a pontuação.
+
+Gráficos de Barras e Caixa:
+
+Use barras para comparar a popularidade de vinhos e como suas descrições se relacionam com a pontuação.
+
+Perguntas:
+
+Quais vinhos têm as descrições mais longas e como isso se relaciona com a pontuação?
+
+Quais vinhos têm a maior diversidade de notas de degustação?
+
+Gráficos recomendados:
+
+Barras ou boxplot para mostrar a relação entre o comprimento das descrições e a pontuação.
+
+Gráfico de barras para comparar a diversidade de notas entre diferentes vinhos.
+
+Como usar:
+
+Um boxplot de Comprimento da Descrição x Pontuação pode ajudar a ver se vinhos com descrições mais longas tendem a ter pontuações mais altas.
+
+Um gráfico de barras de Diversidade de Notas x Vinho mostrará se alguns vinhos têm uma maior variedade de descrições, o que pode ser um indicativo de complexidade ou qualidade.
+
+Resumo da Abordagem de Análise Completa:
+
+Distribuição de Preço e Pontuação:
+
+Boxplot e Violino: Preço e Pontuação por País, Região, Tipo de Vinho (Tinto/Branco).
+
+Barras: Média de Pontuação e Preço por País e Região.
+
+Tendências ao Longo do Tempo:
+
+Gráfico de Linha: Preço e Pontuação ao longo dos anos.
+
+Custo-benefício e Comparações Diretas:
+
+Boxplot e Violino: Preço x Pontuação, Outliers.
+
+Barras: Comparação de Médias de Preço por Variedade/Tipo de Vinho.
+
+Análise de Descrições e Diversidade de Notas:
+
+Barras e Boxplot: Relação entre comprimento da descrição e pontuação.
+
+Barras: Diversidade de Notas.
+
+
+Resumo da Abordagem de Análise Completa:
+
+Distribuição de Preço e Pontuação:
+
+Boxplot e Violino: Preço e Pontuação por País, Região, Tipo de Vinho (Tinto/Branco).
+
+Barras: Média de Pontuação e Preço por País e Região.
+
+Tendências ao Longo do Tempo:
+
+Gráfico de Linha: Preço e Pontuação ao longo dos anos.
+
+Custo-benefício e Comparações Diretas:
+
+Boxplot e Violino: Preço x Pontuação, Outliers.
+
+Barras: Comparação de Médias de Preço por Variedade/Tipo de Vinho.
+
+Análise de Descrições e Diversidade de Notas:
+
+Barras e Boxplot: Relação entre comprimento da descrição e pontuação.
+
+Barras: Diversidade de Notas.
